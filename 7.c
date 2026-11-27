@@ -1,12 +1,11 @@
 #include<stdio.h>                                //MIn Heap and printing in asc order
 #include<stdlib.h>
 
-void heapify(int arr[],int n,int i)
-{
+void heapify(int arr[],int n,int i){
     int smallest=i;
     int l=2*i+1;
     int r=2*i+2;
-
+    
     if(l<n&&arr[l]<arr[smallest])
     smallest=l;
     if(r<n&&arr[r]<arr[smallest])
@@ -34,13 +33,6 @@ int main()
     int n=sizeof(arr)/sizeof(arr[0]);
 
     buildheap(arr,n);
-
-    //printf("Min heap\n");
-    //for(int i=0;i<n;i++)
-    //{
-    //    printf("%d ",arr[i]);
-    //}
-
     while(n>0)
     {
         printf("%d ",arr[0]);
